@@ -1,0 +1,5 @@
+.venv/
+.obsidian/
+output/
+themes/my/
+__pycache__/
