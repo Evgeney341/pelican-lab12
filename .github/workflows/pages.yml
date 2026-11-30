@@ -22,7 +22,7 @@ jobs:
         id: pages
       - run: pip install -r requirements.txt
       - run: python prepare_theme.py
-      - run: pelican content -s publishconf.py
+      - run: python -m pelican content -s publishconf.py
         env:
           PAGES_URL: ${{ steps.pages.outputs.base_url }}
       - uses: actions/upload-pages-artifact@v3
